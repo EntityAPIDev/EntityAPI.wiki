@@ -1,4 +1,3 @@
-#  Contributing to EntityAPI
 If you wish to add a specific feature to EntityAPI or just want to help us, then feel free to fork the repo and start hacking into it. We are open for suggestions and improvements.
 
 To contribute to the project you need to follow our guidelines. 
