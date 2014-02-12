@@ -70,7 +70,7 @@ Like in the example, the class declaration and method should be seperated by a n
 // SOMEONE IMPROVE THIS PART
 
 ### Editing core files. Working with Minecraft internals and messing with our code 
-Editing the code files means that you edit some of our most important classes. Eg: the classes located in io.snw.entityapi.entities. Please don't edit this code, if you do decide to edit them then please don't waste our time and make it something cool. You should also stay away from the build-in reflection api and nbt-lib. If you PR some really usefull code then we can negotiate if we pull or not.
+Editing the core files means that you edit some of our most important classes. Eg: the classes located in io.snw.entityapi.entities. Please don't edit this code, if you do decide to edit them then please don't waste our time and make it something cool. You should also stay away from the build-in reflection api and nbt-lib. If you PR some really usefull code then we can negotiate if we pull or not.
 
 As for working with the Minecraft internals, we provide a usefull reflection api, which we assume you will use. If you need any help on the reflection api then feel free to join the dev channel and ask there. Code with any malicious intend will not get pulled and will get you on the blacklist (aka banlist).
 
