@@ -1,40 +1,60 @@
-If you wish to add a specific feature to EntityAPI or just want to help us, then feel free to fork the repo and start hacking into it. We are open for suggestions and improvements.
+If you feel that a specific feature or issue is not sufficiently addressed in EntityAPI, feel free to fork the repository and start hacking to your heart's content. We are always open to suggestions and improvements.
 
-To contribute to the project you need to follow our guidelines.
+If you need any help or want to talk to us, come join us in IRC - #entityapi @ irc.esper.net.
 
-First of all:
+##Getting Started
+To contribute changes to EntityAPI, first off make sure that you have a free [GitHub account](https://github.com/join). If you're familiar with Git and GitHub, skip straight over to our [general expectations](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#general-expectations), [coding requirements](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#code-requirements) and [Pull Request formatting expectations](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#pull-request-formatting).
 
-## Coding Conventions
-Coding conventions are very important in an API. They define the usage API and the code-level. If everyone who commits code simply ignores these rules, then EntityAPI wouldn't exist today.
+If you're not familiar with Git or GitHub, use the following guide to get started.
+* Fork the repository on GitHub
+* Push your code to the forked repo and submit a Pull Request
+* Create a branch on your fork where you'll be making your changes, making sure that it is named appropriately
+** Creating a branch is as simple as doing the following:
+*** `git branch branchName`
+*** Then checkout the new branch with `git checkout branchName`
+** Check for unnecessary whitespace with git diff --check before committing.
 
-We mostly follow the standard coding conventions defined by Oracle (http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) 
+##General Expectations
+* If you're editing any of our volatile Minecraft Internal code, make sure you know **exactly** what you are doing and what you are changing.
+** This also applies to our built-in NMS, Reflection and NBT libraries.
+** Additions to these areas may likely be accepted if they provide useful changes.
+* Make sure that:
+** You follow the [coding requirements](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#code-requirements) as outlined 
+** Your commit messages are in the [appropriate format]((https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#commit-messages)
+** Your Pull Request is formatted appropriately, according to our [guidelines](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#pull-request-formatting).
+** You're compiling using Java 6.
+** Your contributions are TESTED and work as expected.
 
-We do make a few exeptions, and for your comfort, we will be summing them up here:
+##Code Requirements
+General guidelines:
+* We generally follow the [Sun/Oracle coding standards](http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html) and format.
+* No tabs; only 4 spaces. Eclipse tends to like tabs, so make sure you fix that.
+* No 'weird' mid-statement new lines or column limit.
+* Any major additions or changes should have documentation provided in the Pull Request
+* Imports should be nice and organised.
+
+**Note: Pull Requests will _NOT_ be merged unless they follow these standards.**
 
 ### Fields
-When naming fields you can either choose between lowerCamelCase or just make it all UPPERCASE where you replace spaces by a "_". 
+Field naming generally follows the Sun/Oracle standards, with lowerCamelCase applying to most instances. Hungarian notation should **never** be used
 
-Most of the fields should be uppercase. Basically, when there's one field in the class that is completly uppercase, then all other fields should be too. No matter there are 900 fields in lowerCamelcase and 1 completly UPPERCASE, you still will need to rename the 900 fields. 
+Static and final fields should **always** be UPPERCASE, where spaces are replaced with a "_".
 
-Final fields should _always_ be UPPERCASE. 
-
-Here is an example:
 ```java
 public class MyAwesomeClass {
 
-    private final Object SOME_OBJECT;
+    private final SuperCoolObject SOME_OBJECT;
 
     public MyAwesomeClass() {
-        this.SOME_OBJECT = new Object();
+        this.SOME_OBJECT = new SuperCoolObject();
     }
 }
 ```
-(PS: Fields should **_never_** be named with the Hungarian notation)
 
 ### Methods
-Methods always need to be lowerCamelCase. We do not accept any code that doesn't follow these guidelines. Unlike with fields we are very clear about this. We won't do in discussion about this, how good your code may be, no lowerCamelCase = no pull. 
+Methods are always named in lowerCamelCase. 
 
-Here's an example of lowerCamelCase:
+e.g.
 ```java
 public void doSomethingReallyCool() {
     // Do something cool
@@ -42,34 +62,50 @@ public void doSomethingReallyCool() {
 ```
 
 ### Classes
-Class names must always follow the UpperCamelCase pattern. We only accept names with AlphaNumeric chars. 
-Like the name 'UpperCamelCase' suggest, the first character of a class should always be uppercase.
+Class names must be named using AlphaNumeric chars **_only_** in UpperCamelCase
 
-Example:
+e.g.
 ```java
 public class MyAwesomeClass {
 
-}
-```
-
-### Spacing etc.
-When coding a method the '{' should always be on the same line as the method. (Seperated by a space)
-
-Example:
-```java
-public class CoolClass {
-
-    public void myCoolMethod() { 
-
+    public MyAwesomeClass() {
+        
     }
 }
 ```
 
-Like in the example, the class declaration and method should be seperated by a new line, but the last '}' of the class and of the method shouldn't be seperated by a new line. 
+### Other
+For anything not specifically mentioned here, see the Oracle Documentation linked above.
 
-### Editing core files. Working with Minecraft internals and messing with our code 
-Editing the core files means that you edit some of our most important classes. Eg: the classes located in io.snw.entityapi.entities. Please don't edit this code, if you do decide to edit them then please don't waste our time and make it something cool. You should also stay away from the build-in reflection api and nbt-lib. If you PR some really usefull code then we can negotiate if we pull or not.
+##Commit Messages
+Commit messages must be appropriate and abide by the following expectations:
+* The first line should briefly explain what the commit is achieving and should include any associated ticket numbers from the Issue Tracker. Multiple tickets may be referenced in one commit message. Tickets may be referenced using the following keywords:
+** Fixes #1
+* If necessary, the body of the commit message may be used to further elaborate the need for the change addressed in the commit.
 
-As for working with the Minecraft internals, we provide a usefull reflection api, which we assume you will use. If you need any help on the reflection api then feel free to join the dev channel and ask there. Code with any malicious intend will not get pulled and will get you on the blacklist (aka banlist).
+##Pull Request Formatting
+Pull Request formatting guidelines for EntityAPI are very similar to that of Bukkit (if you are familiar with that).
 
-You are free to edit any of our code as long as it contributes a useful feature. Making pointless contributions with the intention of saying "I contributed to that" is not acceptable and may result in your PR being rejected. In no way can you add your name to the collaborators list or plugin authors (located in plugin.yml). If we find you a valuable contributor then we will add you ourself. Asking for it will wipe out every chance to ever be part of it.
+Pull Requests should be formatted as follows.
+
+####Title
+> Brief Summary. Fixes #1
+>
+> Title example
+> Provide a PR formatting example for Wiki. Fixes #1
+
+####Description
+> #####The Issue
+> Brief summary explaining what this PR is addressing
+>
+> #####Justification for this PR:
+> Provide an explanation of why the proposed changes are required
+>
+> #####PR Breakdown
+> Explanation of what this PR achieves and what the code is doing.
+>
+> #####Relevant PR(s) and Issue(s)
+> If applicable, link to any related PR(s) and Issue(s), accompanied with a reason as to why it is being referenced.
+>
+> e.g.
+> #### - https://github.com/EntityAPIDev/EntityAPI/pull/#### - Reason
