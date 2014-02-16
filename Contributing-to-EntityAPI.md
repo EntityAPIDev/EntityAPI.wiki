@@ -9,21 +9,21 @@ If you're not familiar with Git or GitHub, use the following guide to get starte
 * Fork the repository on GitHub
 * Push your code to the forked repo and submit a Pull Request
 * Create a branch on your fork where you'll be making your changes, making sure that it is named appropriately
-** Creating a branch is as simple as doing the following:
-*** `git branch branchName`
-*** Then checkout the new branch with `git checkout branchName`
-** Check for unnecessary whitespace with git diff --check before committing.
+    * Creating a branch is as simple as doing the following:
+        * `git branch branchName`
+        * Then checkout the new branch with `git checkout branchName`
+    * Check for unnecessary whitespace with git diff --check before committing.
 
 ##General Expectations
 * If you're editing any of our volatile Minecraft Internal code, make sure you know **exactly** what you are doing and what you are changing.
-** This also applies to our built-in NMS, Reflection and NBT libraries.
-** Additions to these areas may likely be accepted if they provide useful changes.
+    * This also applies to our built-in NMS, Reflection and NBT libraries.
+    * Additions to these areas may likely be accepted if they provide useful changes.
 * Make sure that:
-** You follow the [coding requirements](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#code-requirements) as outlined 
-** Your commit messages are in the [appropriate format]((https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#commit-messages)
-** Your Pull Request is formatted appropriately, according to our [guidelines](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#pull-request-formatting).
-** You're compiling using Java 6.
-** Your contributions are TESTED and work as expected.
+    * You follow the [coding requirements](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#code-requirements) as outlined 
+    * Your commit messages are in the [appropriate format]((https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#commit-messages)
+    * Your Pull Request is formatted appropriately, according to our [guidelines](https://github.com/EntityAPIDev/EntityAPI/wiki/Contributing-to-EntityAPI/#pull-request-formatting).
+    * You're compiling using Java 6.
+    * Your contributions are TESTED and work as expected.
 
 ##Code Requirements
 General guidelines:
@@ -80,7 +80,7 @@ For anything not specifically mentioned here, see the Oracle Documentation linke
 ##Commit Messages
 Commit messages must be appropriate and abide by the following expectations:
 * The first line should briefly explain what the commit is achieving and should include any associated ticket numbers from the Issue Tracker. Multiple tickets may be referenced in one commit message. Tickets may be referenced using the following keywords:
-** Fixes #1
+    * Fixes #1
 * If necessary, the body of the commit message may be used to further elaborate the need for the change addressed in the commit.
 
 ##Pull Request Formatting
