@@ -108,4 +108,4 @@ Pull Requests should be formatted as follows.
 > If applicable, link to any related PR(s) and Issue(s), accompanied with a reason as to why it is being referenced.
 >
 > e.g.
-> #### - https://github.com/EntityAPIDev/EntityAPI/pull/#### - Reason
+> - https://github.com/EntityAPIDev/EntityAPI/pull/#### - Reason
