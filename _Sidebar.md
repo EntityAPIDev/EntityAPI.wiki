@@ -1,0 +1,1 @@
+Got something to share? Or just want to talk with the creators of EntityAPI? [Come join us in IRC - `#entityapi` @ `irc.esper.net`](http://webchat.esper.net/?channels=entityapi&prompt=1)
