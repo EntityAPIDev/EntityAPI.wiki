@@ -1,0 +1,1 @@
+Feel like you can make EntityAPI better? Got something awesome to contribute? We're always looking for help! Feel free to place a [fork in this repository](https://github.com/DSH105/EntityAPI/fork) and [submit a pull request!](https://github.com/DSH105/EntityAPI/pulls)
